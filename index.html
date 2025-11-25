@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🧥 Best Black Friday Sales — Men’s Coats</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    h1 { margin: 0; font-size: 2.4rem; }
+
+    .deals-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .deal-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .deal-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .deal-content {
+      padding: 20px;
+    }
+    .deal-title {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .deal-price {
+      color: #b12704;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .deal-desc {
+      margin-bottom: 12px;
+    }
+    .deal-link a {
+      text-decoration: none;
+      color: #0073e6;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🧥 Black Friday Coat Deals — Men’s</h1>
+  </header>
+
+  <div class="deals-container" id="deals-grid">
+    <!-- Deal cards will go here -->
+  </div>
+
+  <script>
+    // A curated list of deals (you can manually update these or pull from a backend)
+    const deals = [
+      {
+        title: "AllSaints Curran Relaxed Wool Coat – 30% Off",
+        price: "$489.30",
+        desc: "AllSaints men’s wool coat, Black Friday sale.",
+        url: "https://www.allsaints.com/us/men/black-friday/coats",
+      },
+      {
+        title: "The North Face Explore Farther Parka",
+        price: "$210",
+        desc: "600-fill down parka with sealed seams, 30% off Black Friday. “Brave the elements…”",
+        url: "https://www.thenorthface.com",
+      },
+      {
+        title: "Everlane The Parka",
+        price: "$179",
+        desc: "Water‑resistant parka, now 40% off in Black Friday.",
+        url: "https://www.everlane.com",
+      },
+      {
+        title: "Ben Sherman Mac / Parka / Harrington Jackets",
+        price: "30%+ Off",
+        desc: "Black Friday sale on coats and jackets at Ben Sherman.",
+        url: "https://www.bensherman.com/black-friday/coats-and-jackets",
+      },
+      {
+        title: "OvercoatUSA Black Overcoat Wool Double Breasted",
+        price: "$203",
+        desc: "Double-breasted wool overcoat, 50% off at OvercoatUSA.",
+        url: "https://www.overcoatusa.com/pages/mens-overcoat-black-friday",
+      },
+    ];
+
+    const grid = document.getElementById("deals-grid");
+
+    deals.forEach(deal => {
+      const card = document.createElement("div");
+      card.className = "deal-card";
+      card.innerHTML = `
+        <div class="deal-content">
+          <div class="deal-title">${deal.title}</div>
+          <div class="deal-price">${deal.price}</div>
+          <div class="deal-desc">${deal.desc}</div>
+          <div class="deal-link"><a href="${deal.url}" target="_blank">Shop it →</a></div>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+  </script>
+
+</body>
+</html>
